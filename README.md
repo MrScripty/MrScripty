@@ -21,6 +21,11 @@ I develop independent, reusable projects that can support many applications. Som
 <td width="33%" valign="top"><a href="https://github.com/MrScripty/Kenoma"><img src="docs/portfolio/assets/stamps/kenoma.webp" alt="Muscles, nerves and bones of a bent right arm in Kenoma" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Kenoma">Kenoma</a></b><br />An arm moved by nothing but its muscles</td>
 <td width="33%" valign="top"><a href="https://github.com/MrScripty/Pumas-Library"><img src="docs/portfolio/assets/stamps/pumas.webp" alt="The Pumas Library desktop app in dark and light themes" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Pumas-Library">Pumas Library</a></b><br />One local model library for every app</td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Eidetic"><img src="docs/portfolio/assets/stamps/eidetic.webp" alt="A screenplay page in Eidetic, with the scenes the AI drafted marked in blue" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Eidetic">Eidetic</a></b><br />A memory system for shaping context over time</td>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Fire-Moss"><img src="docs/portfolio/assets/stamps/fire-moss.webp" alt="A shared Fire Moss board with a picture and a 3D model of a small rover" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Fire-Moss">Fire Moss</a></b><br />One endless board, shared without a server</td>
+<td width="33%" valign="top"><a href="https://bc-ai-ecosystem.github.io/training-your-own-models/"><img src="docs/portfolio/assets/stamps/training-your-own-models.webp" alt="Cover of the book Training Your Own Models" width="100%" /></a><br /><b><a href="https://bc-ai-ecosystem.github.io/training-your-own-models/">Training Your Own Models</a></b><br />A project-first handbook for one 24 GB GPU</td>
+</tr>
 </table>
 
 ## Models, workflows & agent-first development

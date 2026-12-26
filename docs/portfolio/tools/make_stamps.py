@@ -10,7 +10,8 @@ from PIL import Image
 ASSETS = Path(__file__).resolve().parents[1] / 'assets'
 REPO = ASSETS.parents[2]
 STAMP = (640, 400)
-# Each stamp shows the first image of that project's gallery, so the node matches its section.
+# Each project stamp shows the first image of that project's gallery, so the node matches its section.
+# The last three appear only in the profile README.
 STAMPS = {  # name: (original, left, top, width); the height follows from 16:10
     'pumas': ('pumas-library-v0.9-desktop.jpg', 0, 60, 3200),
     'pantograph': ('pantograph-inference-multibranch-graph-completed.png', 330, 210, 2200),
@@ -21,6 +22,9 @@ STAMPS = {  # name: (original, left, top, width); the height follows from 16:10
     'rheon': ('rheon-stirred-tank.png', 250, 240, 1380),
     'rheon-surrogate-lab': ('rheon-dam-break.png', 378, 100, 806),
     'tuldok': ('tuldok-benchmarks-frontier.jpg', 0, 150, 1500),
+    'eidetic': ('eidetic-fill-in.png', 292, 40, 800),
+    'fire-moss': ('fire-moss-board-dark.webp', 40, 125, 1060),
+    'training-your-own-models': ('books/training-your-own-models.png', 0, 40, 1104),
 }
 BANNER_HEIGHT, GAP = 620, 4
 BANNER = [  # original, horizontal center, top, height, strip width
