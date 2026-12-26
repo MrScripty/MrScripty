@@ -173,7 +173,8 @@
       const a = anchor(out, box), b = anchor(into, box);
       if (!a.t || !b.t || !out.offsetParent || !into.offsetParent) { paths[i].setAttribute("d", ""); return; }
       paths[i].style.stroke = getComputedStyle(out).borderTopColor;
-      const k = Math.max(28, Math.hypot(b.x - a.x, b.y - a.y) * 0.45);
+      // Ports that face up and down are close together, so their handles follow the height between them.
+      const k = a.t[1] && b.t[1] ? Math.max(12, Math.abs(b.y - a.y) * 0.6) : Math.max(28, Math.hypot(b.x - a.x, b.y - a.y) * 0.45);
       paths[i].setAttribute("d", `M${a.x} ${a.y}C${a.x + a.t[0] * k} ${a.y + a.t[1] * k} ${b.x + b.t[0] * k} ${b.y + b.t[1] * k} ${b.x} ${b.y}`);
     });
   }
