@@ -570,5 +570,412 @@
       "openarm": "Not used or displayed in this capture; separate OpenArm Multisensor2.0 CC BY4.0 credits remain in the component record.",
       "license_changes": "None; no package-wide license overrides component licenses."
     }
+  },
+  {
+    "file": "assets/pumas-library-v0.9-desktop.jpg",
+    "sha256": "19781da4881dc633c55dd635c029c99e7ed009956242725d44b615c4fc8bb324",
+    "dimensions": [
+      3200,
+      2328
+    ],
+    "source_repository": "MrScripty/Pumas-Library",
+    "source_commit": "6c98ccd13fda481be1edfafc8c5bd8579f2a87f5",
+    "source_path": "docs/images/pumas-library-hero.jpg",
+    "source_url": "https://github.com/MrScripty/Pumas-Library/blob/6c98ccd13fda481be1edfafc8c5bd8579f2a87f5/docs/images/pumas-library-hero.jpg",
+    "scope": "Composite made by the project: the 0.9.0 desktop app in its dark and light themes.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pentimento-octopus.jpg",
+    "sha256": "4df6fd70bcd4b028bf4b462361c9dd138f96e72fffc65284c6c80a434ecf6323",
+    "dimensions": [
+      1920,
+      1200
+    ],
+    "source_repository": "MrScripty/Pentimento",
+    "source_commit": "b5e8821f299ffae331ae48fc4365279a4ad48f1b",
+    "source_path": "docs/images/octopus.jpg",
+    "source_url": "https://github.com/MrScripty/Pentimento/blob/b5e8821f299ffae331ae48fc4365279a4ad48f1b/docs/images/octopus.jpg",
+    "scope": "Reef rendered in Pentimento; color graded afterwards from the EXR file, as the project README states.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pentimento-painting.jpg",
+    "sha256": "fe9cdcb2dfee52b88717515a54fa515131ea7b581e7cc29a323edbecd01d65b8",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "source_repository": "MrScripty/Pentimento",
+    "source_commit": "f97122f8635238a2d8470a56dae765d14cc9a580",
+    "source_path": "docs/images/painting.jpg",
+    "source_url": "https://github.com/MrScripty/Pentimento/blob/f97122f8635238a2d8470a56dae765d14cc9a580/docs/images/painting.jpg",
+    "scope": "The same reef in the Paint workspace: 30 objects, 6.4 million triangles.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/crispen-desktop.jpg",
+    "sha256": "72742793bebf740b752ffacf5c6243febfe736a9cbe26f343139c32e70c641ab",
+    "dimensions": [
+      2520,
+      1470
+    ],
+    "source_repository": "MrScripty/Crispen",
+    "source_commit": "9eb3c394391643a7da44cfc18530b10a1afadda5",
+    "source_path": "docs/images/crispen.jpg",
+    "source_url": "https://github.com/MrScripty/Crispen/blob/9eb3c394391643a7da44cfc18530b10a1afadda5/docs/images/crispen.jpg",
+    "scope": "Desktop app. Pictures cut from CC0 panoramas by Poly Haven.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pixapillars-group.webp",
+    "sha256": "e2b614b4d3ecffc613f958bae24a6a82238fa0fd135566b29255b793e650c815",
+    "dimensions": [
+      2160,
+      1350
+    ],
+    "source_repository": "MrScripty/Pixapillars",
+    "source_commit": "700608c9a3d8b650d1cf11c92bd3908e94ebdfab",
+    "source_path": "docs/group.webp",
+    "source_url": "https://github.com/MrScripty/Pixapillars/blob/700608c9a3d8b650d1cf11c92bd3908e94ebdfab/docs/group.webp",
+    "scope": "A group of generated images.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pixapillars-guide.webp",
+    "sha256": "ef69c6e26a2f399eade23df9bfd0a00b62d258ece42a8354fb6aea5aafd6b7d4",
+    "dimensions": [
+      2160,
+      1350
+    ],
+    "source_repository": "MrScripty/Pixapillars",
+    "source_commit": "700608c9a3d8b650d1cf11c92bd3908e94ebdfab",
+    "source_path": "docs/guide.webp",
+    "source_url": "https://github.com/MrScripty/Pixapillars/blob/700608c9a3d8b650d1cf11c92bd3908e94ebdfab/docs/guide.webp",
+    "scope": "Guided generation in a scene.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pixapillars-scene.webp",
+    "sha256": "edd0e54e8880ddbd052fd7da80a49dabe96e582417cafadca7b6a339991a1836",
+    "dimensions": [
+      2160,
+      1350
+    ],
+    "source_repository": "MrScripty/Pixapillars",
+    "source_commit": "700608c9a3d8b650d1cf11c92bd3908e94ebdfab",
+    "source_path": "docs/scene.webp",
+    "source_url": "https://github.com/MrScripty/Pixapillars/blob/700608c9a3d8b650d1cf11c92bd3908e94ebdfab/docs/scene.webp",
+    "scope": "Look development and timeline.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pixapillars-wall.webp",
+    "sha256": "e325aeefc124b105461d9f875986dd80cb07a7e15d4f7bbd034f4cd7e4352df9",
+    "dimensions": [
+      2160,
+      1350
+    ],
+    "source_repository": "MrScripty/Pixapillars",
+    "source_commit": "700608c9a3d8b650d1cf11c92bd3908e94ebdfab",
+    "source_path": "docs/wall.webp",
+    "source_url": "https://github.com/MrScripty/Pixapillars/blob/700608c9a3d8b650d1cf11c92bd3908e94ebdfab/docs/wall.webp",
+    "scope": "A wall during a run.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/rheon-dam-break.png",
+    "sha256": "1ab322d5410c0dbc9fc715cee3076af1b9388ff9f52e1ed9402b2ff656314e66",
+    "dimensions": [
+      1914,
+      1026
+    ],
+    "source_repository": "MrScripty/Rheon",
+    "source_commit": null,
+    "source": "owner screenshot Screenshot_2026-12-13_18-30-44.png",
+    "scope": "Surrogate Lab live playground with the solver set to Rheon, dam break with a fixed block at 0.55084 s, 119 x 59 x 40 cells, Water/Air PLIC with CUDA multigrid. The app marks no load as validated.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/kenoma-dissection-biceps.png",
+    "sha256": "63e8a27831480f1e1d831c386d22d0b1b8094e275c6490c6969f52c0fb65f172",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "source_repository": "MrScripty/Kenoma",
+    "source_commit": null,
+    "source": "rendered on 2026-12-26 with the local build target/release/kenoma of 2026-12-26 07:40 (branch feature/accurate-arm-baseline, HEAD cb0901d7, with uncommitted changes)",
+    "command": "kenoma --dissect --remove Skin --remove \"Fat under the skin\" --remove \"Deep fascia\" --dark --window --size 1600x1000 --view 25,8 --pose elbow_flexion=90 --select \"Biceps brachii: long head\" --out <file>",
+    "scope": "Dissection view with the elbow at 90 degrees and the long head of biceps selected. Anatomy display, not a simulated motion.",
+    "pixel_edits": "none; written by the app",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY 4.0; nerve landmarks AnatomicMaps human-nerves (University of Auckland, SPARC MAP-Core), Apache-2.0; both modified",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/kenoma-dissection-shoulder.png",
+    "sha256": "1c841dc676553cfb0bc3f25161fd064473ec7837bfd250a7a5930d508586d245",
+    "dimensions": [
+      1920,
+      1200
+    ],
+    "source_repository": "MrScripty/Kenoma",
+    "source_commit": null,
+    "source": "rendered on 2026-12-26 with the local build target/release/kenoma of 2026-12-26 07:40 (branch feature/accurate-arm-baseline, HEAD cb0901d7, with uncommitted changes)",
+    "command": "kenoma --dissect --remove Skin --remove \"Fat under the skin\" --remove \"Deep fascia\" --dark --size 1920x1200 --view 35,10 --pose elbow_flexion=80 --zoom 170 --out <file>",
+    "scope": "Shoulder and chest without skin, 3D view only. Anatomy display, not a simulated motion.",
+    "pixel_edits": "none; written by the app",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science, CC BY 4.0; nerve landmarks AnatomicMaps human-nerves (University of Auckland, SPARC MAP-Core), Apache-2.0; both modified",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/whip-docs-whole-project.png",
+    "sha256": "d06e6a8546e658d1d372f123716ff4a97dbea1c5950636b94b359c1d54148a48",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "source_repository": "MrScripty/whip-docs",
+    "source_commit": "27676f36265c6701afb3e469b167deed33bee2e5",
+    "source": "docs/images/whole-project.png",
+    "scope": "Whip Docs showing its own repository.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/whip-docs-following-a-value.png",
+    "sha256": "deb843302f2efc653899ac8c81e78f2f62d02a75b616fbdc1b4ed5856f429dff",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "source_repository": "MrScripty/whip-docs",
+    "source_commit": "27676f36265c6701afb3e469b167deed33bee2e5",
+    "source": "docs/images/following-a-value.png",
+    "scope": "A value followed through a small sample shop project.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/whip-docs-kinds-of-connection.png",
+    "sha256": "01e3721ab69a822029cc9466f56c527761a8d474f1bac7479f5114cb38110b53",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "source_repository": "MrScripty/whip-docs",
+    "source_commit": "27676f36265c6701afb3e469b167deed33bee2e5",
+    "source": "docs/images/kinds-of-connection.png",
+    "scope": "A small sample class with the key open.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/eidetic-fill-in.png",
+    "sha256": "e0fc5f6fa831bf9cba1f263ff063d75006ca56e289d5f00827a33390525ffbb9",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "source_repository": "MrScripty/Eidetic",
+    "source_commit": "4aa5d3ef6cb4de157bafcb0f214ea1d081ba93e7",
+    "source": "docs/reports/fill-in-2026-12-24/06-fill-done.png on branch feat/agent-story-memory, not on main",
+    "scope": "Script page after the AI filled in missing scenes. The story and the AI text are samples from a stand-in model.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/eidetic-may-not-fit.png",
+    "sha256": "c6535d8aecb92e1a493d374187cc9e42b28fdbe4d8528ac9fda96f0dd93b5632",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "source_repository": "MrScripty/Eidetic",
+    "source_commit": "4aa5d3ef6cb4de157bafcb0f214ea1d081ba93e7",
+    "source": "docs/reports/fill-in-2026-12-24/12-may-not-fit.png on branch feat/agent-story-memory, not on main",
+    "scope": "Later scenes marked after an edit. The story and the AI text are samples from a stand-in model.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/fire-moss-board-dark.webp",
+    "sha256": "6a9f4ff23b7366e3f139ba55a6d9e30ead7858c58662067f9cf39c28df86bec6",
+    "dimensions": [
+      2000,
+      1250
+    ],
+    "source_repository": "MrScripty/Fire-Moss",
+    "source_commit": "b167ed3f08f5e273f5b79318574a84c82ce77b46",
+    "source": "docs/images/board-dark.webp",
+    "scope": "Sample board Moss Rover from the project README.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/fire-moss-comments.webp",
+    "sha256": "f4ecb5d74eaeb86279ad50d808ee59a3451472eee39a98911ad9c8f0cea35f0e",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "source_repository": "MrScripty/Fire-Moss",
+    "source_commit": "b167ed3f08f5e273f5b79318574a84c82ce77b46",
+    "source": "docs/images/comments.webp",
+    "scope": "Sample board Moss Rover from the project README.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/fire-moss-picture-editor.webp",
+    "sha256": "18df1baefb81f2da389d619c3db01530fe0b4e625d46a3b758c2b003809cd02b",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "source_repository": "MrScripty/Fire-Moss",
+    "source_commit": "b167ed3f08f5e273f5b79318574a84c82ce77b46",
+    "source": "docs/images/picture-editor.webp",
+    "scope": "Sample board Moss Rover from the project README.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/fire-moss-sound-editor.webp",
+    "sha256": "d6bae5e29f6aac726067c107dfaf9e9f01953a4008c71a867b2add9487c40fcd",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "source_repository": "MrScripty/Fire-Moss",
+    "source_commit": "b167ed3f08f5e273f5b79318574a84c82ce77b46",
+    "source": "docs/images/sound-editor.webp",
+    "scope": "Sample board Moss Rover from the project README.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/passeur-banner.jpg",
+    "sha256": "d4620e472e0031add1bad7100479b612fa6b8366e7c8eac3caaf2c8807083088",
+    "dimensions": [
+      1916,
+      821
+    ],
+    "source_repository": "MrScripty/Passeur",
+    "source_commit": null,
+    "source": "owner file Passeur_banner.jpg, 12 October 2026",
+    "scope": "Illustrated project banner, not a screenshot.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pixapillars-scene-3d.png",
+    "sha256": "47e47ce57788f41297d7725ee3b00910ecaa3934b06e9c602da6a3c2998feffb",
+    "dimensions": [
+      2560,
+      1568
+    ],
+    "source_repository": "MrScripty/Pixapillars",
+    "source_commit": null,
+    "source": "owner screenshot Screenshot_2026-12-23_18-54-50.png",
+    "scope": "A look dev scene of cut-out generated images seen from the side, app version of 23 December 2026.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pixapillars-inpaint-area.webp",
+    "sha256": "4f7a6a809ae2ad697152cb9a96b48397cdc2a4efd63edd3a82fc0a13cd76d473",
+    "dimensions": [
+      2160,
+      1350
+    ],
+    "source_repository": "MrScripty/Pixapillars",
+    "source_commit": "700608c",
+    "source": "captured on 2026-12-26 from the local app at 700608c on a virtual display, with a temporary copy of one wall and FLUX.3 Image Klein served by Pumas Library",
+    "scope": "Change with AI, Painted area: the area and words before the change.",
+    "pixel_edits": "none; saved as WebP at quality 90",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/pixapillars-inpaint-result.webp",
+    "sha256": "4f90cbd8f662a4d16e16bd247ace12a0a94b479c283d3aaf7ad111e3e108c59e",
+    "dimensions": [
+      2160,
+      1350
+    ],
+    "source_repository": "MrScripty/Pixapillars",
+    "source_commit": "700608c",
+    "source": "captured on 2026-12-26 from the local app at 700608c on a virtual display, with a temporary copy of one wall and FLUX.3 Image Klein served by Pumas Library",
+    "scope": "The version made from that area and those words. An earlier try with a smaller area left the sky empty.",
+    "pixel_edits": "none; saved as WebP at quality 90",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/rheon-pump.png",
+    "sha256": "78b9828104c2b9cbd8f820367e17034f95c8b64988e4bb8b5ef4e7cc3b7e9343",
+    "dimensions": [
+      1429,
+      1510
+    ],
+    "source_repository": "MrScripty/Rheon",
+    "source_commit": "42249777f3661e6dfe4c9fef55a0bae39d7b8fab",
+    "source": "docs/implementation/voxel-pump.png",
+    "scope": "Centrifugal pump example. A demonstration without a measurement to compare with.",
+    "pixel_edits": "none; original bytes",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/rheon-desktop.png",
+    "sha256": "9494c9c057a53daa091578a176bcece0276f173824bb73eac7d9fe6eb8f30647",
+    "dimensions": [
+      1680,
+      1050
+    ],
+    "source_repository": "MrScripty/Rheon",
+    "source_commit": "42249777f3661e6dfe4c9fef55a0bae39d7b8fab",
+    "source": "captured on 2026-12-26 from a build of main on a virtual display",
+    "command": "rheon-desktop --example dam-break",
+    "scope": "Built-in dam-break example, 16 cells per axis, step 62 of 120.",
+    "pixel_edits": "none",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/rheon-washing-machine.png",
+    "sha256": "9ef877a6a08442ee3498d64fc496b6549367217a9176b356d2173ef480873056",
+    "dimensions": [
+      1920,
+      1200
+    ],
+    "source_repository": "MrScripty/Rheon",
+    "source_commit": "42249777f3661e6dfe4c9fef55a0bae39d7b8fab",
+    "source": "computed on 2026-12-26; The example was run from an unchanged copy of main with one addition that writes the computed fields to disk. The picture was rendered from those fields with PyVista.",
+    "command": "voxel_washer 80 0.6 cuda-mg",
+    "scope": "Washing machine example at 80 voxels per metre, 0.56 s. The water surface is the half-full level, smoothed; the water inside the tub wall is closed off for the picture. Color is speed. The drawn vanes match the solver\u2019s solid cells. No measurement to compare with.",
+    "pixel_edits": "rendered image",
+    "visually_inspected": true
+  },
+  {
+    "file": "assets/rheon-stirred-tank.png",
+    "sha256": "b61db9e93b7212f3ba1ebd28c3fe66126c0a80f2994f120e21371dc16750751f",
+    "dimensions": [
+      1920,
+      1200
+    ],
+    "source_repository": "MrScripty/Rheon",
+    "source_commit": "42249777f3661e6dfe4c9fef55a0bae39d7b8fab",
+    "source": "computed on 2026-12-26; The example was run from an unchanged copy of main with one addition that writes the computed fields to disk. The picture was rendered from those fields with PyVista.",
+    "command": "voxel_stirred_tank 64 A-5 oil 247 1.5 cuda",
+    "scope": "Stirred tank example, paddle A-5 in oil at 247 rpm, 64 voxels, 1.5 turns. Curves follow the momentary velocity; color is speed.",
+    "pixel_edits": "rendered image",
+    "visually_inspected": true
   }
 ]

@@ -10,27 +10,42 @@
 
 I develop independent, reusable projects that can support many applications. Some began as experiments, and many contain areas of active research. Practical applications give that research real problems to solve and ways to test the results. Ideas can move between projects without becoming runtime dependencies.
 
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Pentimento"><img src="docs/portfolio/assets/stamps/pentimento.webp" alt="An octopus on a reef being painted in Pentimento" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Pentimento">Pentimento</a></b><br />Sculpt, texture, light and render in one scene</td>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Pixapillars"><img src="docs/portfolio/assets/stamps/pixapillars.webp" alt="A group of generated images in Pixapillars: whales, fox astronauts, ceramic monsters and beetles" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Pixapillars">Pixapillars</a></b><br />Endless walls of locally generated images</td>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Crispen"><img src="docs/portfolio/assets/stamps/crispen.webp" alt="A desert sunset being graded in Crispen" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Crispen">Crispen</a></b><br />Color grading that other programs can embed</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Rheon"><img src="docs/portfolio/assets/stamps/rheon.webp" alt="Curves of flow around a four-blade paddle in a stirred tank, simulated in Rheon" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Rheon">Rheon</a></b><br />3D fluid simulation and AI training data</td>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Kenoma"><img src="docs/portfolio/assets/stamps/kenoma.webp" alt="Muscles, nerves and bones of a bent right arm in Kenoma" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Kenoma">Kenoma</a></b><br />An arm moved by nothing but its muscles</td>
+<td width="33%" valign="top"><a href="https://github.com/MrScripty/Pumas-Library"><img src="docs/portfolio/assets/stamps/pumas.webp" alt="The Pumas Library desktop app in dark and light themes" width="100%" /></a><br /><b><a href="https://github.com/MrScripty/Pumas-Library">Pumas Library</a></b><br />One local model library for every app</td>
+</tr>
+</table>
+
 ## Models, workflows & agent-first development
 
 | Project | Purpose & current direction |
 | --- | --- |
-| [Pumas Library](https://github.com/MrScripty/Pumas-Library) | A Rust model-management layer for local AI deployment: acquisition, downloads, storage, metadata and shared configuration so apps can reuse models without duplicating files. Inference plugins support development and testing. |
+| [Pumas Library](https://github.com/MrScripty/Pumas-Library) | One local model library shared by every app on the machine. A Rust backend finds, downloads and imports models, keeps their metadata and runtime requirements beside the files, and serves them locally. Version 0.9 adds speech, video and image-to-3D models, managed runtimes and a new desktop app. |
 | [Pantograph](https://github.com/MrScripty/Pantograph) | Node-based AI workflows across inference backends, with retained data and execution history for later inspection. Resource-aware scheduling that looks ahead across the graph is in development. |
 | [Chrema](https://github.com/MrScripty/Chrema) | Agent composition from reusable components, designed to make inputs, decisions and outputs observable so people and other agents can inspect and refine them. Pumas models → Pantograph execution → Chrema composition describes the wider design; integrations are developing separately. |
 | [Passeur](https://github.com/MrScripty/Passeur) | Local coding-agent delegation across providers, with durable tasks and repository coordination. Research into overlapping edits and structural coordination aims to reduce intervention and integration conflicts. |
 | [Coding Standards](https://github.com/MrScripty/Coding-Standards) | Domain-modeling and agent-interface research using a graph-memory engine. Current typed MCP tools expose navigation and retained workflow state; the broader aim is agent-transparent observability for studying and improving interactions. |
-| [Whip Docs](https://github.com/MrScripty/whip-docs) | A visual workspace in development for understanding code structure and collaborating with coding agents: inspecting designs and proposed changes, then guiding the work through the same interface. Current prototypes combine a file-and-symbol graph with an intent journal. |
-| [Eidetic](https://github.com/MrScripty/Eidetic) | A clip-based knowledge graph for shaping context over time. The aim is to move, trim, split and rearrange clips to control which graph information contributes to context and output; screenwriting is one application. |
+| [Whip Docs](https://github.com/MrScripty/whip-docs) | Draws a codebase as an architect's model you can walk into. Follow a value through the code, move along the Git history, and write what should change on any part for a coding agent to pick up. Reads a dozen languages, on your own computer. |
+| [Eidetic](https://github.com/MrScripty/Eidetic) | A clip-based knowledge graph for shaping context over time. Its first application is screenwriting: write the scenes you know, let the AI draft the rest, and see which later scenes no longer fit after a change. |
 | [Pumas Playground](https://github.com/MrScripty/Pumas-Playground) | A local developer workbench for inspecting a running Pumas gateway, trying individual model operations and reviewing responses and receipts. It uses an existing runtime rather than installing models or inference providers. |
 
 ## Creative tools & applications
 
 | Project | Purpose & current direction |
 | --- | --- |
-| [Pentimento](https://github.com/MrScripty/Pentimento) | A Bevy rendering workspace with several web and native frontend approaches, providing a practical setting for hybrid-interface development. Linux is the current supported platform. |
-| [Crispen](https://github.com/MrScripty/Crispen) | Reusable color-correction and grading tools, designed for standalone adjustments or embedding in other creative software. |
+| [Pentimento](https://github.com/MrScripty/Pentimento) | A desktop 3D art app where sculpting, texture painting, modeling and rendering share one scene, with nothing to export or bake between steps. Written in Rust on Bevy. In active development, Linux only for now. |
+| [Pixapillars](https://github.com/MrScripty/Pixapillars) | One prompt fills an endless wall of images or 3D models, generated on your own computer through Pumas Library. Change part of an image by painting over it, then arrange the good ones in 3D scenes with materials, light, a shot board and a timeline. |
+| [Crispen](https://github.com/MrScripty/Crispen) | A color grading library in the manner of DaVinci Resolve's color page: node graphs, wheels, curves, keys, tracking, scopes and HDR export. Other programs embed it, agents drive it over JSON-RPC or MCP, and the desktop app is optional. |
 | [Korino-Reaves](https://github.com/MrScripty/Korino-Reaves) | A fork-based Unreal asset-inspection and modding workbench, combining Godot, Svelte and native tooling to inspect, compare and extract assets. |
 | [Tuldok](https://github.com/MrScripty/Tuldok) | Create and curate model-training datasets, review the data, and follow workflows through to training results. Current work includes image data and small-model experiments. |
+| [Fire Moss](https://github.com/MrScripty/Fire-Moss) | An endless board a group edits together live in the browser, with notes, spreadsheets, diagrams, media and 3D models. Browsers connect to each other, with no account and no application server. [Open the app](https://mrscripty.github.io/Fire-Moss/). |
 | [Book-Be-Gone](https://github.com/MrScripty/Book-Be-Gone) | A personal book-digitization utility: capture pages with a webcam, run OCR, review the result and export editable Markdown. |
 | [Commonlight](https://github.com/MrScripty/Commonlight) | A portrait-studio prototype for BC + AI members, with consent-based capture, restrained photo cleanup, consistent presentation and optional shareable galleries. |
 | [Lanternwake](https://github.com/MrScripty/Lanternwake) | An in-development Godot/C# 3D visual novel exploring guided and adaptive storytelling with local AI. The authored island mystery is distinct from optional AI conversations; current model-deployment and real-microphone qualification remain pending. |
@@ -39,9 +54,9 @@ I develop independent, reusable projects that can support many applications. Som
 
 | Project | Purpose & current direction |
 | --- | --- |
-| [Rheon](https://github.com/MrScripty/Rheon) | A general 3D fluid-physics solver in development, intended to generate training data for faster AI surrogate simulation. Current native solver work and its UI remain distinct from surrogate experiments. |
+| [Rheon](https://github.com/MrScripty/Rheon) | A 3D fluid simulator in development. It simulates water and air around solid parts, including moving ones such as a pump wheel or a washing machine agitator, on the CPU or an NVIDIA GPU. Its runs become training data for faster AI solvers. Force and turbulence predictions still need validation. |
 | [Rheon Surrogate Lab](https://github.com/MrScripty/rheon-surrogate-lab) | Controlled experiments replacing Rheon's iterative pressure solve with learned models, retaining numerical comparisons and timing evidence. Results belong to their documented fixed-box conditions, not a general speed or accuracy guarantee. |
-| [Kenoma](https://github.com/MrScripty/Kenoma) | Soft- and rigid-body physics research toward anatomically detailed muscle and skeleton simulation, including contracting soft bodies. Current posing tools and held-arm prototypes explore parts of that larger goal. |
+| [Kenoma](https://github.com/MrScripty/Kenoma) | A simulation of the human arm in which nothing is posed by hand: muscles pull on tendons, tendons pull on bones, and the bones turn at joints. A free [online book](https://mrscripty.github.io/Kenoma/) builds it from first principles. Deformable muscles are in progress. |
 
 ## Books & research
 

@@ -23,16 +23,16 @@ try:
             page.on('pageerror',lambda e:errors.append(str(e)));page.goto(url,wait_until='networkidle')
             # Tagline color encodes the project's category, so only the type treatment must match.
             styles=page.locator('.project-deck').evaluate_all('(xs)=>xs.map(e=>{let s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.fontWeight,s.fontStyle,s.lineHeight]})')
-            check(name+' fourteen matching taglines',len(styles)==14 and all(s==styles[0] for s in styles))
+            check(name+' eighteen matching taglines',len(styles)==18 and all(s==styles[0] for s in styles))
             styles=page.locator('h3.project-title').evaluate_all('(xs)=>xs.map(e=>{let s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.fontWeight,s.color]})')
-            check(name+' matching project names',len(styles)==14 and all(s==styles[0] for s in styles))
+            check(name+' matching project names',len(styles)==18 and all(s==styles[0] for s in styles))
             check(name+' dark theme',page.locator('body').evaluate('(e)=>getComputedStyle(e).backgroundColor')=='rgb(29, 32, 36)')
             books=page.locator('#books').bounding_box();lantern=page.locator('#lanternwake').bounding_box()
             check(name+' Applications before books',lantern['y']+lantern['height']<=books['y'])
             check(name+' supplied Lanternwake image',page.locator('#lanternwake img').count()==1 and page.locator('#lanternwake img').get_attribute('src').startswith('assets/Lanternwake_2026-10-07_13-43-35.jpg'))
             a=page.locator('#tuldok').bounding_box();b=page.locator('#eidetic').bounding_box();check(name+' stacked apps',b['y']>=a['y']+a['height'])
             if name in ['desktop','mobile']:
-                for id in ['pumas','pantograph','chrema','rheon-surrogate-lab','tuldok','book-be-gone','eidetic','whip-docs','rheon','kenoma','standards','lanternwake','passeur']:
+                for id in ['pumas','pantograph','chrema','rheon-surrogate-lab','tuldok','book-be-gone','eidetic','whip-docs','rheon','kenoma','standards','lanternwake','passeur','pentimento','crispen','pixapillars','story-memory-bench','fire-moss']:
                     card=page.locator('#'+id)
                     for img in card.locator('img:visible').all():img.evaluate('(i)=>i.decode()')
                     card.screenshot(path=str(OUT/f'{name}-{id}.png'))
@@ -70,13 +70,13 @@ try:
             check(name+' no overflow or errors',not errors and page.evaluate('document.documentElement.scrollWidth<=innerWidth'))
             page.close()
         page=browser.new_page(viewport={'width':390,'height':844},java_script_enabled=False);page.goto(url)
-        check('no JS all 19 image links visible',page.locator('.capture-button:visible').count()==19)
+        check('no JS all 42 image links visible',page.locator('.capture-button:visible').count()==42)
         check('no JS no inert controls',page.locator('.gallery-controls').count()==0);page.close()
         page=browser.new_page(viewport={'width':390,'height':844},reduced_motion='no-preference');page.goto(url)
         gallery=page.locator('#pantograph .capture-gallery');gallery.locator('button').last.evaluate('(b)=>b.click()')
         check('short normal-motion fade',gallery.evaluate('(g)=>g.getAnimations({subtree:true}).some(a=>a.effect.getTiming().duration===150)'))
         page.wait_for_function('document.querySelector("#pantograph .capture-gallery").getAnimations({subtree:true}).length===0')
-        lab=page.locator('#rheon-surrogate-lab img');check('Surrogate Lab has its own capture','Surrogate Lab' in lab.get_attribute('alt') and 'Jacobi PCG' in lab.get_attribute('alt') and page.locator('#rheon img').count()==1)
+        lab=page.locator('#rheon-surrogate-lab img');check('Surrogate Lab splash names its real solver',lab.count()==2 and lab.first.get_attribute('src').startswith('assets/rheon-dam-break.png') and 'Rheon’s own' in lab.first.get_attribute('alt') and 'Jacobi PCG' in lab.last.get_attribute('alt'));check('Rheon shows simulations and its app',page.locator('#rheon img').count()==4);check('Pentimento opens with its app',page.locator('#pentimento img').first.get_attribute('src').startswith('assets/pentimento-painting.jpg'))
         page.close();browser.close()
 finally:
     server.shutdown();server.server_close()

@@ -157,3 +157,16 @@ All source pixels were inspected before integration. Original PNG bytes are pres
 - **Kenoma:** two owner screenshots of the arm lifting a ball, muscles coloured by active fibre stress, at elbow 39.4° and 80.9°: `assets/kenoma-arm-fibre-stress-extended.jpg` and `assets/kenoma-arm-fibre-stress-flexed.jpg`. The BodyParts3D/DBCLS and Arm26/OpenSim credits on `image-credits.html` still apply.
 - All four were converted from PNG to JPEG at quality 90 (no chroma subsampling); no pixels were edited. Their hashes are in `assets/capture-provenance.json`.
 - The earlier Tuldok and Kenoma images (`tuldok-workspace-results.jpg`, `tuldok-workbench-image.jpg`, `tuldok-workbench-text.jpg`, `kenoma-held-anatomy-scene.png`, `kenoma-two-character-scene.png`, `kenoma-anatomical-arm-apparatus.png`) were removed from the repository at the owner's request; the sections above describe them as they were.
+
+## New project images — 26 December 2026
+
+- **Pentimento, Crispen, Pixapillars and Pumas Library 0.9:** the images of each project's own README, copied byte for byte from the public `main` branch.
+- **Rheon:** the washing machine and stirred tank were computed on 26 December 2026 with the examples on `main` and rendered from the saved fields. The pump is the image from the Rheon documentation, and the desktop app is a new capture of its dam-break example.
+- **Rheon Surrogate Lab:** the owner's screenshot of the live playground (13 December 2026) as `assets/rheon-dam-break.png`. Its panel names the solver: Rheon with CUDA multigrid, not a trained model. The page says so.
+- **Pixapillars inpainting:** two captures of one real change made with FLUX.3 in the local app. The 3D scene is the owner's screenshot of 23 December.
+- **Whip Docs and Fire Moss:** the images of each project's own README on `main`. **Passeur:** the owner's banner.
+- **Eidetic:** captures of the new page editor from the pushed branch `feat/agent-story-memory`, not yet on `main`; the page says so, and that the text is a sample.
+- The earlier Whip Docs, Eidetic and `rheon.jpg` images stay in `assets/` but are no longer shown.
+- **Kenoma:** two dark views written by the app itself on 26 December 2026 (`kenoma --dissect ... --out`). The dissection view is on the pushed branch `feature/accurate-arm-baseline`, not yet on `main`; the page says so. The two arm-lift screenshots follow them.
+- Commits, commands, hashes and limits are in `assets/capture-provenance.json`; credits are on `image-credits.html`.
+- `assets/stamps/` and the profile README's `banner.jpg` are crops made from these originals by `tools/make_stamps.py`. The originals are unchanged.
