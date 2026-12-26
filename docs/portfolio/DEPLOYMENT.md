@@ -1,3 +1,17 @@
+# Published project-map pictures and new projects — 26 December 2026
+
+- Source: `9e22d75` on `redesign/portfolio-2026-12-26`.
+- Published `gh-pages`: `9e824c2`. Pages build `built` at that commit; deployment run [52019084466](https://github.com/MrScripty/MrScripty/actions/runs/52019084466) completed successfully.
+- URL: https://mrscripty.github.io/MrScripty/
+- Bundle: 70 runtime files copied byte-for-byte from the source commit (39 new, 4 changed). 21 earlier files, including the previous versioned CSS/JS, stay for cached pages.
+- Before publishing, the isolated bundle passed `browser_check.py`, 1,434 gallery checks and 249 refinement checks. `verify.py` reported only the missing `.nojekyll`, which `gh-pages` already has.
+- After deployment: all 70 live files matched the bundle by SHA-256. The live page loaded at 1440 and 390 px with no console errors or failed requests, and Rheon opened with the stirred tank.
+- Not yet live: the profile README and its pictures are served from `main`, which this release does not change.
+
+The records below are historical.
+
+---
+
 # Published node-canvas redesign — 2 November 2026
 
 - Source: `f99cc66` on `redesign/portfolio-2026-11-02`.
