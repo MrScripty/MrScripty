@@ -22,7 +22,7 @@ STAMPS = {  # name: (original, left, top, width); the height follows from 16:10
     'rheon': ('rheon-stirred-tank.png', 250, 240, 1380),
     'rheon-surrogate-lab': ('rheon-dam-break.png', 378, 100, 806),
     'tuldok': ('tuldok-benchmarks-frontier.jpg', 0, 150, 1500),
-    'eidetic': ('eidetic-fill-in.png', 292, 40, 800),
+    'eidetic': ('eidetic-fill-in.png', 0, 0, 1440),
     'fire-moss': ('fire-moss-board-dark.webp', 40, 125, 1060),
     'training-your-own-models': ('books/training-your-own-models.png', 0, 40, 1104),
 }
